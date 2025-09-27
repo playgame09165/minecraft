@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Infinite 3D Minecraft (2D view)</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="gameCanvas"></canvas>
+
+<!-- Attributes Panel -->
+<div id="attributesPanel">
+    <h3>Player Attributes</h3>
+    <div>m: 0</div>
+    <div>kg: 0</div>
+    <div>s: 0</div>
+    <div>A: 0</div>
+    <div>K: 0</div>
+    <div>cd: 0</div>
+    <div>mol: 0</div>
+    <div>Au: 0</div>
+    <div>Ag: 0</div>
+    <div>D: 0</div>
+    <div>❤️: 0</div>
+</div>
+
+<!-- Shop Modal -->
+<div id="shopMenu" style="display:none; position:absolute; top:50px; left:50px; background:#eee; padding:10px;">
+    <div id="shopOptions"></div>
+    <button onclick="closeShop()">Close</button>
+</div>
+
+<!-- Force input -->
+<!-- <input type="text" id="forceInput" placeholder="e.g., 2kg*1000m/1s"> -->
+<input type="text" id="forceInput" placeholder="e.g., 2kg*1000m/1s" style="display:none;">
+
+<!-- Scripts -->
+<script src="EngineeringSimulator/mechanical/mechanical.js"></script>
+
+<script src="js/main.js"></script> 
+
+<script src="js/shop.js"></script>
+<!-- Place this in your HTML after main.js -->
+<script src="js/imageplace.js"></script>
+<script src="animation.js" type="module"></script>
+
+
+     <!-- core game logic -->
+</body>
+</html>

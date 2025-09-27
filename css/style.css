@@ -1,0 +1,76 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+canvas {
+    display: block;
+    background-color: #87ceeb;
+}
+
+/* Attributes panel */
+#attributesPanel {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    padding: 12px 18px;
+    background: rgba(0,0,0,0.7);
+    color: #00ffcc;
+    font-family: monospace;
+    border: 2px solid #00ffaa;
+    border-radius: 8px;
+    box-shadow: 0 0 15px #00ffaa;
+    display: none;
+}
+#attributesPanel h3 {
+    margin-top: 0;
+    color: #ffff66;
+    text-shadow: 0 0 5px #ff0;
+}
+#attributesPanel div {
+    margin: 3px 0;
+}
+
+/* Force input */
+#forceInput {
+    display: none;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 200px;
+    padding: 5px;
+    font-family: monospace;
+    font-size: 14px;
+}
+
+
+#shopPanel {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(50,50,50,0.95);
+    color: white;
+    padding: 20px;
+    border: 2px solid white;
+    z-index: 100;
+}
+#shopPanel button {
+    display: block;
+    margin: 10px 0;
+}
+
+
+
+#shopMenu {
+    width: 300px;
+    background: #f0f0f0;
+    border-radius: 10px;
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+    padding: 10px;
+}
+#shopMenu button {
+    margin-top: 5px;
+    padding: 5px 10px;
+}
